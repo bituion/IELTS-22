@@ -1,0 +1,197 @@
+{
+  "id": "01_自然地理",
+  "sentences": [
+    {
+      "en": "The study of our planet encompasses the **atmosphere**, the **hydrosphere**, and the **lithosphere**, each playing a vital role in sustaining life.",
+      "zh": "对我们星球的研究包括大气层、水圈和岩石圈，它们各自在维持生命方面发挥着至关重要的作用。"
+    },
+    {
+      "en": "Within the air we breathe, **oxygen** is essential, though its concentration is influenced by various **oxide** compounds.",
+      "zh": "在我们呼吸的空气中，氧气是必不可少的，尽管其浓度受到各种氧化物化合物的影响。"
+    },
+    {
+      "en": "The rising levels of **carbon dioxide** are a global concern, while **hydrogen** remains the most abundant element in the universe.",
+      "zh": "二氧化碳水平上升是全球关注的问题，而氢仍然是宇宙中最丰富的元素。"
+    },
+    {
+      "en": "Deep below the surface, the Earth's **core** is surrounded by the **mantle** and the relatively thin **crust**.",
+      "zh": "在地表深处，地核被地幔和相对薄的地壳包围。"
+    },
+    {
+      "en": "Geographers use **longitude** and **latitude** to pinpoint locations, often looking toward the **horizon** at varying **altitude** levels.",
+      "zh": "地理学家使用经度和纬度来精确定位，通常在不同的海拔高度向地平线看。"
+    },
+    {
+      "en": "Natural **disaster** events and any minor **mishap** can have **catastrophic** consequences.",
+      "zh": "自然灾害事件和任何小事故都可能造成灾难性后果。"
+    },
+    {
+      "en": "A **calamity** such as a **volcano** that begins to **erupt** spewing **magma** can **endanger** local communities and **jeopardise** (or **jeopardize**) fragile ecosystems.",
+      "zh": "像火山这样的灾难开始喷发，喷出的岩浆会危及当地社区，危及（或危害）脆弱的生态系统。"
+    },
+    {
+      "en": "The **destructive** forces of nature are often linked to a **phenomenon** like **El Nino**, which alters global **greenhouse** conditions.",
+      "zh": "自然的破坏力通常与厄尔尼诺现象有关，厄尔尼诺现象改变了全球温室条件。"
+    },
+    {
+      "en": "Even a small **pebble** or a simple **magnet** found near an **ore** deposit can tell much about the local **mineral** wealth, including **marble**, **quartz**, and **granite**.",
+      "zh": "即使是在矿床附近发现的小卵石或简单的磁铁也可以说明当地的矿产资源，包括大理石、石英和花岗岩。"
+    },
+    {
+      "en": "The **weather** is driven by **thermodynamic** forces, manifesting as a gentle **breeze** or a sudden **gust**.",
+      "zh": "天气是由热力驱动的，表现为轻微的微风或突如其来的阵风。"
+    },
+    {
+      "en": "During a **monsoon**, a **gale** can escalate into a **hurricane**, **tornado**, or **typhoon**.",
+      "zh": "在季风期间，大风可能会升级为飓风、龙卷风或台风。"
+    },
+    {
+      "en": "In urban areas, **smog** and **fume** often mix with **mist**, reducing visibility.",
+      "zh": "在城市地区，烟雾经常与雾霾混合，降低能见度。"
+    },
+    {
+      "en": "Coastal regions must prepare for a **tsunami** following an **earthquake** or **seismic** activity.",
+      "zh": "沿海地区必须为地震或地震活动后的海啸做好准备。"
+    },
+    {
+      "en": "In contrast, inland areas may suffer from **drought**, followed by **flooding** when a **torrent** of rain arrives.",
+      "zh": "相比之下，内陆地区可能遭受干旱，然后在暴雨到来时发生洪水。"
+    },
+    {
+      "en": "In mountainous **terrain**, an **avalanche** can reshape the **landscape**.",
+      "zh": "在山区地形中，雪崩可以重塑景观。"
+    },
+    {
+      "en": "Across every **continent**, from a deep **cave** to a towering **cliff**, the Earth's features are diverse.",
+      "zh": "在每个大陆上，从深洞到高耸的悬崖，地球的特征都是多样的。"
+    },
+    {
+      "en": "A **glacier** may feed a **swamp** or flow into a **delta** before reaching a broad **plain** or an elevated **plateau**.",
+      "zh": "冰川可能在到达广阔的平原或高原之前将沼泽或流入三角洲。"
+    },
+    {
+      "en": "Even in a **desert**, an **oasis** provides life.",
+      "zh": "即使在沙漠中，绿洲也能提供生命。"
+    },
+    {
+      "en": "The **globe** is divided into the Northern and Southern **hemisphere** by the **equator**.",
+      "zh": "地球被赤道分为北半球和南半球。"
+    },
+    {
+      "en": "The **arctic** and **Antarctic** regions surround each **pole**, where the **polar** **climate** is extreme as the Earth rotates on its **axis**.",
+      "zh": "北极和南极地区环绕着每个极点，当地球沿其轴线旋转时，极地气候是极端的。"
+    },
+    {
+      "en": "Human activity can cause the environment to **deteriorate**, **aggravate** existing problems, and **degrade** the land.",
+      "zh": "人类活动会导致环境恶化，加剧现有问题，并使土地退化。"
+    },
+    {
+      "en": "While some attempt to **upgrade** infrastructure, natural forces continue to **erode** the **coast**.",
+      "zh": "虽然有些人试图升级基础设施，但自然力量继续侵蚀海岸。"
+    },
+    {
+      "en": "The **Mediterranean**, the **Atlantic**, and the **pacific** **ocean** are central to **marine** life and global **navigation**.",
+      "zh": "地中海、大西洋和太平洋是海洋生物和全球导航的核心。"
+    },
+    {
+      "en": "A **gulf** provides a sheltered **beach** or **shore** where the **tide** and **current** are influenced by lunar phases.",
+      "zh": "海湾提供了一个有遮蔽的海滩或海岸，潮汐和水流受到月相的影响。"
+    },
+    {
+      "en": "Water flows from a **source** through a **brook** or **stream**, which may be **shallow** and **superficial** or deep and **rough**.",
+      "zh": "水从源头流过小溪或溪流，可能是浅而表面的，也可能是深而粗糙的。"
+    },
+    {
+      "en": "The **terrain** can be **flat**, **smooth**, **sandy**, **stony**, **vertical**, or **steep**.",
+      "zh": "地形可以是平坦的、光滑的、沙质的、石质的、垂直的或陡峭的。"
+    },
+    {
+      "en": "Lines of **latitude** run **parallel**, sometimes passing through a **narrow** **peninsula** or the **mainland** of **Oceania**.",
+      "zh": "纬度线平行，有时穿过狭窄的半岛或大洋洲大陆。"
+    },
+    {
+      "en": "**Meteorology** helps us understand why a **mild** climate might see **heating** or a **moderate** **warm** **thermal** trend in the **tropics**.",
+      "zh": "气象学有助于我们理解为什么温和的气候可能会在热带地区看到温暖或温暖的热量趋势。"
+    },
+    {
+      "en": "In **arid** regions, the air is never **moist**, **damp**, or **humid**.",
+      "zh": "在干旱地区，空气永远不会潮湿、潮湿或潮湿。"
+    },
+    {
+      "en": "Conversely, a **snowy** winter brings **frost**, **hail**, and eventually a **thaw**.",
+      "zh": "相反，下雪的冬天会带来霜冻、冰雹和最终的解冻。"
+    },
+    {
+      "en": "The **chill** of a **freeze** in **frigid** zones can make one **tremble** and **shiver**.",
+      "zh": "寒冷地区的寒冷会让人颤抖和颤抖。"
+    },
+    {
+      "en": "A **stormy** night with **thunder** and **lightning** might bring a heavy **downpour** of **rainfall**, or perhaps just a **sprinkle** followed by a **rainbow**.",
+      "zh": "雷鸣闪电的暴风雨夜晚可能会带来暴雨，或者可能只是一阵雨水，然后是彩虹。"
+    },
+    {
+      "en": "After a quick **shower**, the **Celsius** **temperature** might drop, as the **forecast** predicted.",
+      "zh": "快速淋浴后，温度可能会下降，正如预测的那样。"
+    },
+    {
+      "en": "From a **mountain** **peak**, one can **mount** a vantage point on a mountain **range**, a **ridge** or a **slope** to **overlook** a lush **valley** on the **hillside**.",
+      "zh": "从山峰上，您可以在山脉、山脊或山坡上登上观景点，俯瞰山坡上郁郁葱葱的山谷。"
+    },
+    {
+      "en": "Whether in the **southern**, **southeast**, **southwest**, **northeast**, **northwest**, **eastern**, or **oriental** regions, environmental changes are **inevitable** and often **irreversible**.",
+      "zh": "无论是在南部、东南部、西南部、东北部、西北部、东部还是东部地区，环境变化都是不可避免的，而且往往是不可逆转的。"
+    },
+    {
+      "en": "Nature acts **irregularly**, and **inappropriate** land use can lead to **abnormal** **sediment** and **silt** buildup in **muddy** waters, **dirt**, or **clay** deposits.",
+      "zh": "大自然的行为不规则，不适当的土地利用可能导致泥泞的水域、污垢或粘土沉积物中积聚异常的沉积物和淤泥。"
+    },
+    {
+      "en": "In **rural** areas and the **suburb** or **outskirts**, even a **remote**, **desolate**, or **distant** location **adjacent** to a city can be affected by **toxic** **pollution**.",
+      "zh": "在农村地区和郊区或郊区，即使是靠近城市的偏远、荒凉或遥远的地方也可能受到有毒污染的影响。"
+    },
+    {
+      "en": "A **pollutant** can **contaminate** the fine **geology** of the **border**, **margin**, or **fringe** of a tectonic **plate**.",
+      "zh": "污染物可能会污染构造板块边界、边缘或边缘的精细地质。"
+    },
+    {
+      "en": "**Debris** in a **crack** or **gap** in the earth can be a **splendid** sign of **grand** and **magnificent** shifts.",
+      "zh": "地球裂缝或缝隙中的碎片可能是宏伟而壮观的转变的辉煌标志。"
+    },
+    {
+      "en": "The **wilderness** is a **super**, **interesting**, and **dramatic** place.",
+      "zh": "荒野是一个超级有趣、引人入胜的地方。"
+    },
+    {
+      "en": "However, as we **deforest** **barren** lands to make them **fertile**, we must **fertilise** (or **fertilize**) responsibly.",
+      "zh": "然而，当我们砍伐贫瘠的土地以使其肥沃时，我们必须负责任地施肥（或施肥）。"
+    },
+    {
+      "en": "Our **solar** and **lunar** **calendar** marks the **sunrise**, **sunset**, and the occasional **eclipse**.",
+      "zh": "我们的日历和农历标志着日出、日落和偶尔的日食。"
+    },
+    {
+      "en": "At **dusk**, the world can look like a **heaven**ly **paradise**, with **sunshine** casting a long **shade** or **shadow**.",
+      "zh": "黄昏时分，世界看起来像一个天堂，阳光投射出长长的阴影。"
+    },
+    {
+      "en": "Water **vapour** (or **vapor**) will **evaporate**, **circulate**, and **precipitate** into a **reservoir** or over a **waterfall**.",
+      "zh": "水蒸气（或蒸气）将蒸发、循环并沉淀到水库中或瀑布上方。"
+    },
+    {
+      "en": "A **fountain** or **spring** might see **dew** **pour** and **drain**, while a single **drip** can **drown** a small insect if the water **gush**es or a violent wind begins to **blow** or **puff**.",
+      "zh": "喷泉或泉水可能会有露水倾泻和排水，而如果水涌或狂风开始吹拂或吹起，一滴水就可以淹死小昆虫。"
+    },
+    {
+      "en": "In the **dense** **intensity** of an **intensive** storm, a **flash** of light may **emerge** and **float** across the sky.",
+      "zh": "在强烈风暴的密集强度下，可能会出现一道闪光并漂浮在天空中。"
+    },
+    {
+      "en": "The **environment** and its **surrounding** **condition** create a **situation** where **nature** remains both **natural** and threatened by **artificial** or **synthetic** materials.",
+      "zh": "环境及其周围条件创造了一种自然既天然又受到人造或合成材料威胁的情况。"
+    },
+    {
+      "en": "Finally, our reliance on **petrol**, **gas**, **gasoline**, and **petroleum** continues to shape the global energy **landscape**.",
+      "zh": "最后，我们对汽油、天然气、汽油和石油的依赖继续塑造全球能源格局。"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>文章练习</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="row">
+          <a class="link" href="./index.html">← 返回列表</a>
+          <div class="spacer"></div>
+          <button id="checkAllBtn" class="btn">检查全部</button>
+        </div>
+        <h1 id="articleTitle" class="title">文章</h1>
+        <p class="subtitle" id="articleMeta"></p>
+        <p class="note">
+          操作：右侧每句点击“检查本句”校验；左侧可点击展开英文原句对照。
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <div id="pairs" class="pairs"></div>
+    </main>
+
+    <script type="module" src="./article.js"></script>
+  </body>
+</html>
